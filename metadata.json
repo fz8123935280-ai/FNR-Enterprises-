@@ -1,0 +1,6 @@
+{
+  "name": "FNR Enterprise",
+  "description": "Retail and wholesale product catalog app for FNR Enterprise with WhatsApp ordering, categories, and full admin management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

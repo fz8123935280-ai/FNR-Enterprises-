@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">FNR Enterprise</string>
+    <string name="brand_subtitle">Retail &amp; Wholesale</string>
+    <string name="brand_tagline">Trusted Supply Partner</string>
+    <string name="order_button">Order</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_call">Call</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_share_app">Share App</string>
+    <string name="admin_panel_title">Admin Panel</string>
+    <string name="admin_manage_products">Manage Products</string>
+    <string name="admin_add_product">Add New Product</string>
+    <string name="admin_categories">Categories</string>
+    <string name="admin_pdf_export">PDF Export</string>
+    <string name="admin_banner">Banner Customization</string>
+    <string name="search_products_hint">Search products, SKU or category…</string>
+    <string name="all_categories">All</string>
+    <string name="empty_catalog_title">No products found</string>
+    <string name="empty_catalog_subtitle">Try another category or add new items from the Admin Panel.</string>
+    <string name="cd_brand_logo">FNR Enterprise logo</string>
+    <string name="cd_search">Search catalog</string>
+    <string name="cd_admin_panel">Open Admin Panel</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_whatsapp_order">Order on WhatsApp</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_pick_image">Choose image from gallery</string>
+    <string name="default_phone">+919876543210</string>
+    <string name="default_whatsapp">+919876543210</string>
+    <string name="default_share_message">Explore FNR Enterprise Retail &amp; Wholesale catalog for quality products. Contact us on WhatsApp or call us to place your order!</string>
+    <string name="local_storage_notice">Catalog changes are saved locally on this device.</string>
+</resources>
